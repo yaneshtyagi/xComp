@@ -1,0 +1,9 @@
+.vs/
+*.suo
+*.user
+bin/
+obj/
+Backup/
+_UpgradeReport_Files/
+UpgradeLog*.XML
+UpgradeLog*.htm
